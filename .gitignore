@@ -8,3 +8,13 @@ __pycache__/
 
 #SQlite database
 *.db
+htmlcov/
+*.pyc
+gen_tests/
+sample_test.py
+testrun.py
+library_service_backup.py
+banner.png
+readme
+requirements_specification.md
+student_instructions.md

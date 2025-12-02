@@ -43,7 +43,14 @@ def add_book():
         return render_template('add_book.html')
     
     # Use business logic function
-    success, message = add_book_to_catalog(title, author, isbn, total_copies)
+    success, message = add_book_to_catalog(
+    	title,
+        author,
+        isbn,
+        total_copies,
+        total_copies
+    )
+
     
     if success:
         flash(message, 'success')
